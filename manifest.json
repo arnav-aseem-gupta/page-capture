@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Page Capture",
+  "version": "1.1.1",
+  "description": "Local region and two-axis full-page screenshots for Brave, powered by Firefox's region heuristics.",
+  "minimum_chrome_version": "109",
+  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "Page Capture — region or full-page capture", "default_icon": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"}},
+  "icons": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {"default": "Ctrl+Shift+S", "mac": "Command+Shift+S"},
+      "description": "Start or cancel region selection"
+    }
+  }
+}

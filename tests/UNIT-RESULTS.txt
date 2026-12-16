@@ -1,0 +1,33 @@
+✔ original minimum thresholds and preferred region (2.078452ms)
+✔ first qualifying non-heading rectangle wins (0.308599ms)
+✔ heading climbs to eligible parent (0.198853ms)
+✔ explicit ARIA article ancestor wins, oversized article does not (0.208962ms)
+✔ Mozilla sibling extension when heading parent too large (0.21328ms)
+✔ viewport-aware maximum (0.549221ms)
+✔ open shadow hit testing and circular host protection (0.265749ms)
+✔ same-origin iframe mapping and frame fallback (0.393539ms)
+✔ shipped manifest is MV3, narrowly permissioned, all files exist (1.811341ms)
+✔ PNG crop pixel scaling 1 (2.68439ms)
+✔ PNG crop pixel scaling 1.25 (1.197158ms)
+✔ PNG crop pixel scaling 2 (1.50728ms)
+✔ reject invalid selection before capture (2.629557ms)
+✔ reject changed active tab before returning screenshot (4.264065ms)
+✔ single viewport plans a single tile (0.544583ms)
+✔ vertical, horizontal and bidirectional tile grids (0.309561ms)
+✔ clamped final tile removes horizontal and vertical overlap and scrollbars (0.336912ms)
+✔ left-side scrollbar inset and fractional pixel rounding produce adjoining destination edges (0.445396ms)
+✔ tile count, canvas side, pixel limit and wrong scroll are rejected (0.954973ms)
+✔ worker assembles and exposes a full two-axis PNG preview, all four tiles (6.410564ms)
+✔ worker rejects out-of-order or cancelled full capture (2.146901ms)
+✔ worker rejects active-tab changes during full-page capture (1.298538ms)
+✔ preview successful copy closes only the current preview tab (1.857026ms)
+✔ preview clipboard failure keeps tab open for retry or save (1.14502ms)
+✔ preview save preserves data URL for download and closes after browser handoff (42.377732ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 297.133347
